@@ -1,0 +1,212 @@
+<resources>
+    <string name="app_name">MindSheet</string>
+    <string name="splash_tagline">Tempat aman untuk menuliskan perasaanmu</string>
+    <string name="splash_version">Versi 1.0</string>
+    <string name="cd_logo">Logo MindSheet</string>
+    <string name="cd_avatar">Foto profil</string>
+    <string name="cd_mood">Ikon mood</string>
+    <string name="cd_delete">Hapus jurnal</string>
+    <string name="cd_search">Cari jurnal</string>
+    <string name="cd_add_journal">Tulis jurnal baru</string>
+    <string name="cd_affirmation_icon">Ikon afirmasi</string>
+    <string name="cd_menu_icon">Ikon menu</string>
+    <string name="dash">-</string>
+    <string name="zero">0</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_journal">Jurnal</string>
+    <string name="nav_affirmation">Afirmasi</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_mood">Mood</string>
+    <string name="menu_tutorial">Tutorial</string>
+    <string name="login_title">Selamat datang kembali</string>
+    <string name="login_subtitle">Masuk untuk melanjutkan jurnalmu</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="login_forgot">Lupa password?</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_register">Daftar</string>
+    <string name="register_heading">Buat Akun</string>
+    <string name="register_title">Mulai perjalananmu</string>
+    <string name="register_subtitle">Isi data singkat untuk membuat akun di perangkat ini</string>
+    <string name="hint_name">Nama panggilan</string>
+    <string name="hint_confirm_password">Konfirmasi password</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_have_account">Sudah punya akun?</string>
+    <string name="register_to_login">Masuk</string>
+    <string name="home_mood_title">Bagaimana perasaanmu hari ini?</string>
+    <string name="home_mood_hint">Ketuk satu untuk langsung menulis jurnal</string>
+    <string name="home_stat_total">Total jurnal</string>
+    <string name="home_stat_week">7 hari terakhir</string>
+    <string name="home_stats_title">Statistik mood</string>
+    <string name="home_stats_empty">Belum ada data. Tulis jurnal pertamamu untuk melihat statistik.</string>
+    <string name="home_quick_title">Menu cepat</string>
+    <string name="home_quick_selfcare">Self-Care</string>
+    <string name="home_quick_education">Edukasi</string>
+    <string name="home_quick_help">Bantuan</string>
+    <string name="home_aff_tag">Afirmasi hari ini</string>
+    <string name="home_aff_more">Lihat semua afirmasi</string>
+    <string name="journal_title">Jurnal Saya</string>
+    <string name="journal_search_hint">Cari judul atau isi jurnal</string>
+    <string name="write_mood_label">Bagaimana perasaanmu?</string>
+    <string name="write_title_hint">Judul (opsional)</string>
+    <string name="write_content_hint">Tulis ceritamu di sini...</string>
+    <string name="write_delete">Hapus</string>
+    <string name="write_save">Simpan</string>
+    <string name="affirmation_subtitle">Ketuk salah satu kartu untuk membaca dan membagikannya</string>
+    <string name="detail_share">Bagikan</string>
+    <string name="detail_write">Tulis di jurnal</string>
+    <string name="tutorial1_title">Selamat Datang</string>
+    <string name="tutorial1_desc">Di halaman Afirmasi kamu bisa membaca kalimat-kalimat positif untuk menenangkan dan menguatkan diri.</string>
+    <string name="tutorial2_title">Ketuk untuk Membuka</string>
+    <string name="tutorial2_desc">Ketuk salah satu kartu untuk membaca afirmasi dengan tampilan penuh. Dari sana kamu bisa membagikannya ke orang tersayang.</string>
+    <string name="tutorial3_title">Jadikan Bahan Jurnal</string>
+    <string name="tutorial3_desc">Pilih \"Tulis di jurnal\" untuk memulai catatan dari afirmasi yang paling menyentuhmu hari ini.</string>
+    <string name="tutorial_close">Mengerti</string>
+    <string name="selfcare_tab_breathing">Pernapasan</string>
+    <string name="selfcare_tab_stress">Stres</string>
+    <string name="selfcare_tab_grounding">Grounding</string>
+    <string name="selfcare_tab_sleep">Tidur</string>
+    <string name="selfcare_write">Catat perasaanku</string>
+    <string name="breath_practice_title">Latihan Berpandu</string>
+    <string name="breath_cycle_idle">Siap memulai 4 siklus</string>
+    <string name="breath_phase_idle">Duduk dengan nyaman, lalu tekan Mulai.</string>
+    <string name="breath_start">Mulai</string>
+    <string name="edu_card1_title">Memahami Kesehatan Mental</string>
+    <string name="edu_card2_title">Kapan perlu bantuan?</string>
+    <string name="edu_card2_body">Cemas, sedih, atau lelah itu manusiawi. Namun jika kamu merasakan hal-hal berikut dalam waktu lama dan mengganggu aktivitas sehari-hari, pertimbangkan untuk bicara dengan tenaga profesional:\n\n• Perubahan besar pada pola tidur atau nafsu makan\n• Sulit berkonsentrasi atau kehilangan minat pada hal yang biasanya disukai\n• Menarik diri dari keluarga dan teman\n• Merasa tidak berharga atau putus asa\n\nMencari bantuan adalah tanda peduli pada diri sendiri, bukan kelemahan.</string>
+    <string name="edu_read_more">Baca artikel lengkap</string>
+    <string name="edu_need_help">Butuh bantuan sekarang?</string>
+    <string name="help_intro_title">Kamu tidak sendirian</string>
+    <string name="help_intro_body">Kalau perasaanmu terasa terlalu berat, kamu boleh meminta bantuan. Berbicara dengan orang yang tepat bisa membuat bebanmu lebih ringan.</string>
+    <string name="help_healing_title">Healing119 (Kemenkes)</string>
+    <string name="help_healing_body">Layanan pertolongan pertama psikologis gratis dari Kementerian Kesehatan, tersedia 24 jam lewat telepon dan WhatsApp. Layanan ini bukan pengganti terapi jangka panjang.</string>
+    <string name="help_call_119">Telepon 119 (ekstensi 8)</string>
+    <string name="help_call_note">Setelah tersambung ke 119, pilih ekstensi 8. Sambungan bisa terkendala tergantung operator dan lokasi.</string>
+    <string name="help_website">Buka healing119.id</string>
+    <string name="help_emergency_title">Dalam keadaan bahaya?</string>
+    <string name="help_emergency_body">Jika kamu atau orang di dekatmu berada dalam bahaya langsung, hubungi 112 atau segera datang ke IGD rumah sakit terdekat.</string>
+    <string name="help_call_112">Telepon 112</string>
+    <string name="help_disclaimer">MindSheet adalah aplikasi jurnal dan bukan pengganti psikolog, psikiater, atau layanan darurat.</string>
+
+    <!-- Teks asli kamu, tidak diubah -->
+    <string name="jurnal">
+    Kesehatan mental, yang secara holistik didefinisikan oleh Badan Kesehatan
+        Dunia (World Health Organization) serta diperkaya oleh berbagai hasil
+        riset multidisiplin dari ranah neurosains, psikologi klinis, psikiatri,
+        sosiologi, dan psikoneuroimunologi, merupakan sebuah kondisi kesejahteraan
+        subjektif dan fungsional yang sangat kompleks serta dinamis, di mana seorang
+        individu tidak hanya terbebas dari berbagai manifestasi gangguan jiwa atau
+        penyakit mental semata, melainkan juga memiliki kapasitas kognitif,
+        emosional, dan perilaku yang optimal untuk menyadari serta mengembangkan
+        potensi dirinya secara penuh, mengolah dan mengelola berbagai tingkat stres
+        serta tekanan kehidupan harian secara konstruktif, bekerja secara efektif,
+        produktif, dan kreatif, serta memberikan kontribusi yang positif, bermakna,
+        dan berkelanjutan bagi lingkungan keluarga maupun komunitas masyarakat luas
+        di mana ia hidup dan berinteraksi, di mana jika ditinjau dari perspektif
+        biologis dan neurosains modern sebagaimana tercantum dalam berbagai publikasi
+        jurnal neurologi terkemuka, keberlanjutan stabilitas kesehatan mental manusia
+        sangat bergantung pada regulasi sistem saraf pusat, efisiensi plastisitas
+        sinaptik, serta keseimbangan berbagai neurotransmiter utama seperti serotonin
+        yang mengatur suasana hati dan persepsi kepuasan, dopamin yang mengontrol
+        mekanisme penghargaan, motivasi, dan kebahagiaan, gamma-aminobutyric acid
+        (GABA) yang menenangkan aktivitas sistem saraf dari kejenuhan eksitatorik,
+        serta norepinefrin yang mengendalikan kewaspadaan dan respons terhadap tantangan
+        eksternal, di mana adanya gangguan atau ketidakseimbangan sintesis, reuptake,
+        maupun sensitivitas reseptor dari molekul-molekul kimiawi ini dapat memicu
+        timbulnya berbagai jenis simptom afektif maupun kognitif, selain peranan
+        neurotransmiter, struktur anatomis dan fungsi jaringan otak seperti korteks
+        prefrontal yang bertanggung jawab atas fungsi eksekutif, pengambilan keputusan,
+        penalaran logis, dan kontrol impuls, amigdala yang memproses respons ancaman,
+        rasa takut, serta persepsi emosi emosional, hipokampus yang berperan vital dalam
+        pembentukan memori deklaratif dan regulasi stres, serta aksis
+        hipotalamus-hipofisis-adrenal (HPA axis) yang mengendalikan sekresi hormon
+        kortisol dan adrenalin, memainkan peran yang sangat krusial dalam membentuk
+        cara seorang individu bereaksi terhadap ketegangan lingkungan, di mana pendedahan
+        terhadap stresor kronis yang berkepanjangan dapat memicu respons peradangan
+        neurogenik (neuroinflammation), penurunan kadar faktor neurotropik yang
+        diturunkan dari otak (Brain-Derived Neurotrophic Factor / BDNF), hingga
+        atrofi struktural pada hipokampus yang secara klinis berkolerasi erat dengan
+        meningkatnya risiko gangguan depresi mayor, gangguan kecemasan tergeneralisasi
+        (GAD), serta gangguan stres pascatrauma (PTSD), sedangkan dari sisi psikologis
+        dan perkembangan kepribadian yang dipaparkan dalam teori-teori klasik hingga
+        kontemporer seperti teori perkembangan psikososial Erik Erikson, teori keterikatan
+        emosional (attachment theory) John Bowlby, serta teori kepribadian
+        psikodinamika dan humanistik, pembentukan struktur mental yang tangguh
+        (resilient) sangat dibentuk oleh kualitas pengasuhan awal di masa kanak-kanak
+        (early childhood experiences), kehangatan pola asuh orang tua, ketersediaan
+        figur lekat yang responsif dan aman, serta tingkat pemenuhan kebutuhan dasar
+        akan kasih sayang dan rasa aman, di mana hadirnya trauma masa kecil (Adverse
+        Childhood Experiences / ACEs) seperti kekerasan fisik, emosional, pengabaian,
+        maupun perceraian orang tua yang tidak terkelola dengan baik dapat menanamkan
+        skema kognitif disfungsional (dysfunctional cognitive schema), perasaan tidak
+        berharga, dan gaya keterikatan cemas atau menghindar yang berpotensi menjadi
+        faktor kerentanan psikologis di masa dewasa, di samping faktor perkembangan,
+        pendekatan kognitif-perilaku (Cognitive Behavioral Theory) yang dipelopori
+        oleh Aaron Beck menegaskan bahwa kesehatan mental individu juga dipengaruhi
+        secara langsung oleh sejauh mana seseorang mampu mengenali dan memodifikasi
+        pikiran-pikiran otomatis yang irasional, distorsi kognitif seperti katastrofisasi,
+        pemikiran hitam-putih, personalisasi berlebihan, serta abstraksi selektif
+        yang kerap menjadi pemicu munculnya perasaan putus asa, rasa bersalah
+        yang berlebihan, dan penurunan motivasi hidup, sementara pendekatan psikologi
+        positif (positive psychology) yang diprakarsai Martin Seligman menekankan
+        pentingnya membangun aspek PERMA (Positive Emotion, Engagement, Relationships,
+        Meaning, dan Accomplishment) guna mencapai kondisi keberfungsian manusia
+        yang paling optimal atau yang dikenal sebagai kondisi flourishing, kemudian
+        saat memasuki era modernisasi yang ditandai oleh pesatnya perkembangan teknologi
+        digital dan globalisasi, berbagai jurnal sosiologi dan psikologi media
+        mengidentifikasi munculnya tantangan-tantangan baru yang memengaruhi kesehatan
+        mental masyarakat perkotaan, termasuk maraknya kecanduan media sosial,
+        sindrom kekhawatiran tertinggal (Fear of Missing Out / FOMO), krisis identitas
+        akibat kecenderungan membandingkan kehidupan pribadi dengan citra
+        ideal yang ditampilkan orang lain di dunia maya (social comparison theory),
+        perundungan siber (cyberbullying), serta paparan infodemik atau kelebihan
+        beban informasi (information overload) yang berisiko mengikis konsentrasi,
+        memicu kecemasan eksistensial, mengganggu pola tidur alami, serta memperparah
+        isolasi emosional di tengah masyarakat yang secara virtual terhubung erat
+        namun secara fisik dan emosional semakin terasingkan, ditinjau dari perspektif
+        esehatan kerja dan ergonomi psikososial, lingkungan kerja kontemporer yang
+        menuntut produktivitas tinggi, jam kerja berlebihan, ketidakpastian karier,
+        ketidakseimbangan antara usaha dan penghargaan (effort-reward imbalance),
+        serta kaburnya batasan antara kehidupan profesional dan pribadi turut menyumbang
+        peningkatan angka sindrom kelelahan kerja (burnout syndrome), yang ditandai
+        oleh kelelahan emosional yang amat sangat, depersonalisasi atau sikap sinis
+        terhadap pekerjaan, serta penurunan rasa pencapaian pribadi, yang apabila
+        dibiarkan tanpa adanya intervensi dari pihak manajemen dan regulasi keselamatan
+        kerja dapat berkembang menjadi gangguan depresi klinis serta memicu
+        fenomena ketidakhadiran kerja akibat sakit psikologis (absenteeism dan
+        presenteeism), dalam dimensi gaya hidup dan interaksi fisiologis-psikologis,
+        riset mengenai aksis usus-otak (gut-brain axis) dan ritme sirkadian
+        membuktikan bahwa pilihan gaya hidup harian seperti pemenuhan nutrisi
+        seimbang yang kaya akan prebiotik dan antioksidan, kepatuhan terhadap
+        higiene tidur yang berkualitas (sleep hygiene) untuk mendukung proses
+        konsolidasi memori dan pembersihan limbah metabolik otak via sistem glimfatik,
+        pematuhan aktivitas fisik teratur yang merangsang endorphin, serta pembatasan
+        konsumsi zat adiktif seperti alkohol, kafein berlebih, dan nikotin memiliki
+        dampak langsung yang sangat signifikan dalam menjaga ambang batas toleransi
+        tubuh terhadap stres serta memelihara kestabilan emosi dari hari ke hari,
+        secara sosio-kultural dan ekonomi, determinan sosial kesehatan mental
+        sebagaimana dijelaskan dalam pendekatan epidemiologi sosial menunjukkan bahwa
+        ketimpangan pendapatan, diskriminasi gender, rasisme sistemik, marjinalisasi
+        kelompok rentan, ketidakpastian tempat tinggal, serta minimnya akses terhadap
+        pendidikan dan pekerjaan yang layak secara sistematis meningkatkan beban
+        stresor psikososial pada kelompok masyarakat tertentu, yang sayangnya kerap
+        kali diperparah oleh kuatnya stigma negatif, tabu budaya, dan anggapan keliru
+        bahwa gangguan jiwa adalah bentuk kelemahan karakter atau kurangnya iman,
+        sehingga menciptakan hambatan struktural yang menghalangi penderita untuk
+        mencari pertolongan medis maupun psikologis secara dini, oleh sebab itu,
+        untuk mewujudkan ekosistem kesehatan mental yang menyeluruh dan inklusif,
+        diperlukan pendekatan holistik yang mengintegrasikan upaya preventif melalui
+        pendidikan literasi kesehatan mental sejak dini di sekolah, pelatihan kecakapan
+        hidup (life skills) dan kesadaran penuh (mindfulness), upaya kuratif melalui
+        layanan psikoterapi berbasis bukti seperti Terapi Perilaku Kognitif (CBT),
+        Terapi Dialektis Perilaku (DBT), Terapi Desensitisasi dan Pemrosesan Ulang
+        Gerakan Mata (EMDR), serta farmakoterapi psikiatri yang rasional di bawah
+        pengawasan dokter spesialis jiwa, hingga upaya promotif berbasis kebijakan
+        publik seperti integrasi jaminan kesehatan jiwa dalam sistem kesehatan nasional,
+        penyediaan ruang publik hijau yang mendukung interaksi komunitas, serta
+        penciptaan hukum perlindungan terhadap penyandang disabilitas psikososial
+        agar setiap individu dapat hidup dengan bermartabat, berdaya, dan mencapai
+        taraf kesehatan jiwa yang setinggi-tingginya.
+    </string>
+</resources>
